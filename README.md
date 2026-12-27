@@ -1,6 +1,6 @@
-# Positivus Landing Page
+# Positivus
 
-A responsive landing-page implementation built with semantic HTML5, CSS3 and vanilla JavaScript.
+A responsive page implementation built with semantic HTML5, CSS3 and vanilla JavaScript.
 
 ## Run locally
 1. Open this folder in Visual Studio Code.
